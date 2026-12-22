@@ -13,6 +13,6 @@ echo "== Hanzi Writer stroke data"
 mkdir -p hwd && (cd hwd && npm pack hanzi-writer-data@2.0 && tar xzvf hanzi-writer-data-*.tgz | tail -3)
 
 echo "== Python packages"
-pip install opencc-python-reimplemented pypinyin
+pip install opencc-python-reimplemented pypinyin cairosvg pillow
 
 ls -la

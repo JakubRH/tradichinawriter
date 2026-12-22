@@ -23,6 +23,10 @@ Keyboard: ← / → previous / next, R random, Q quiz, S speak.
 - `/strokes/`, `/glyph/`: SVG diagrams used by the pages.
 - `sitemap.xml`, `robots.txt`, `404.html`, `.nojekyll`.
 
+## App (PWA)
+
+The site can be installed from the browser and works offline. `sw.js` keeps the writer and visited pages; the button on the home page saves the stroke data (`/offline/strokes-basic.json`, then `strokes-rest.json`), the myths and the TOCFL Band A lists. With a connection, pages always load from the network first. Hanzi Writer 3.7.3 (MIT) is served from `/assets/`.
+
 ## Rebuilding
 
 Run from the repository root. The site has no build step at runtime.
@@ -31,6 +35,7 @@ Run from the repository root. The site has no build step at runtime.
 bash tools/fetch_sources.sh                                  # creates ./data (not committed)
 python3 tools/build_data.py data merged.json                 # merge vocabulary and levels
 python3 tools/build_site.py merged.json data .               # index.html and all static pages
+python3 tools/build_pwa.py merged.json data .                # manifest, icons, service worker, offline packs
 ```
 
 - `tools/site_vocab.json`: words, zhuyin, pinyin, English and topics. `build_data.py` holds the corrections applied to it.

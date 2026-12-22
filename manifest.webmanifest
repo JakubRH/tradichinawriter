@@ -1,0 +1,47 @@
+{
+ "name": "Tradi China Writer",
+ "short_name": "Tradi Writer",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "description": "Practise writing Traditional Chinese characters: stroke order, zhuyin, pinyin and TOCFL word lists.",
+ "lang": "en",
+ "categories": [
+  "education"
+ ],
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "icons": [
+  {
+   "src": "/assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "TOCFL word lists",
+   "url": "/tocfl/"
+  },
+  {
+   "name": "Chinese myths",
+   "url": "/myths/"
+  },
+  {
+   "name": "Make a worksheet",
+   "url": "/worksheets/custom/"
+  }
+ ]
+}

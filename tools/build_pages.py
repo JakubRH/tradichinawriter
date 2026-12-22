@@ -175,6 +175,9 @@ def page(path, title, desc, body, crumbs, extra='', head=''):
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#111111">
+<script src="/assets/pwa.js" defer></script>
 <link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{ld}</script>
 {head}
@@ -309,7 +312,7 @@ for i, c in enumerate(cats):
          body, [HOME, ('Topics', '/topics/'), (en, f'/topics/{slug(c)}/')])
 
 # ---------- character pages ----------
-WRITER_JS = '''<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@latest/dist/hanzi-writer.min.js"></script>
+WRITER_JS = '''<script src="/assets/hanzi-writer.min.js"></script>
 <script>
 (function(){
   var box = document.getElementById('writer'), ch = box.dataset.char;
